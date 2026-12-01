@@ -9,7 +9,6 @@
 **Students:** Jawad Raza, Syed Ahmad Ali Shah
 **Email:** jawadkhili814@example.com
 **GitHub:** https://github.com/jawadkhilji814-sudo/epitrack
-**Original repository:** https://github.com/Ahmi-pixel/Epitrack
 
 ---
 
