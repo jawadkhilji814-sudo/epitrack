@@ -6,8 +6,10 @@
 
 **University:** University of Lahore, BSCS Program
 **Supervisor:** Miss Rabiya Ali
-**Student:** Syed Ahmad Ali Shah
-**GitHub:** https://github.com/Ahmi-pixel/Epitrack
+**Students:** Jawad Raza, Syed Ahmad Ali Shah
+**Email:** jawadkhili814@example.com
+**GitHub:** https://github.com/jawadkhilji814-sudo/epitrack
+**Original repository:** https://github.com/Ahmi-pixel/Epitrack
 
 ---
 
@@ -205,11 +207,18 @@ Test: ~4,650 (15%)
 
 ---
 
+## ⚠️ Medical Disclaimer
+
+EpiTrack is an academic project and is **not a medical device**. Its results are not a diagnosis and must not replace advice from a qualified doctor or dermatologist.
+
+---
+
 ## 📞 Contact
 
 **Supervisor:** Miss Rabiya Ali, University of Lahore
-**Student:** Syed Ahmad Ali Shah
-**GitHub:** https://github.com/Ahmi-pixel/Epitrack
+**Students:** Jawad Raza, Syed Ahmad Ali Shah
+**Email:** jawadkhilji814@example.com
+**GitHub:** https://github.com/jawadkhilji814-sudo/epitrack
 
 ---
 
