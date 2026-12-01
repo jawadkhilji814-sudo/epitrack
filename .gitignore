@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+/lib/
+/lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Large model files
+*.h5
+*.hdf5
+*.keras
+*.pkl
+*.pickle
+*.tflite
+*.pb
+*.ckpt
+
+# Data directories (too large for git)
+ml/data/ham10000/
+ml/data/isic2019/
+ml/data/Dermnet/
+ml/data/organized/
+ml/data/organized_merged/
+ml/data/organized_clean_24/
+
+# Model checkpoints
+ml/models/*.h5
+ml/models/*.tflite
+ml/models/checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+credentials.json
+config.json
+
+# Temporary
+*.tmp
+*.log
+*.bak
+*.swp
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Flutter (mobile/)
+mobile/build/
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/android/.gradle/
+mobile/android/.kotlin/
+mobile/android/local.properties
+mobile/**/ephemeral/
+mobile/**/*.iml
+mobile/asset/
